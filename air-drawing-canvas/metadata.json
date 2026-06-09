@@ -1,0 +1,10 @@
+{
+  "name": "Air Drawing Canvas",
+  "description": "An interactive air drawing application that uses MediaPipe Hands and your webcam to paint neon glowing trails on a dark canvas using hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
